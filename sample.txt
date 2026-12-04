@@ -1,1 +1,10 @@
-Hello, this is my first Go Reloaded test.
+HELLO WORLD (low)
+hello beautiful world (cap, 2)
+hello world (up)
+good morning (low, 2)
+1E (hex)
+101 (bin)
+hello , world !
+Wait ... what !?
+I am ' happy '
+There is a apple

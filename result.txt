@@ -1,1 +1,10 @@
-Hello, this is my first Go Reloaded test.
+HELLO world
+hello Beautiful World
+hello WORLD
+good morning
+30
+5
+hello, world!
+Wait... what!?
+I am 'happy'
+There is an apple
